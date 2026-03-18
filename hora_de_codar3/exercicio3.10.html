@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //10 - Escreva um programa em que o usuário informe 10 valores e escreva quantos desses valores
+        //  lidos estão entre os números 24 e 42 (incluindo os valores 24 e 42) e quantos deles estão fora deste intervalo.
+
+        alert("Vamos contar quantos valores estão entre 24 e 42.");
+
+        var dentroIntervalo = 0;
+        var foraIntervalo = 0;
+
+        for (var i = 1; i <= 10; i++){
+            var valor = parseFloat(prompt("Digite o valor " + i + ": "));
+
+            if (valor >= 24 && valor <= 42){
+                dentroIntervalo++;
+            } else {
+                foraIntervalo++;
+            }
+        }
+
+        alert("Valores dentro do intervalo [24, 42]: " + dentroIntervalo);
+        alert("Valores fora do intervalo [24, 42]: " + foraIntervalo);
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

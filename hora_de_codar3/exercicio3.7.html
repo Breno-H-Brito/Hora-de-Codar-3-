@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        //7 - Escreva um algoritmo para ler as notas de avaliações de um aluno, calcule e imprima a média (simples) desse aluno. 
+        // Só devem ser aceitos valores válidos durante a leitura (0 a 10) para cada nota. 
+        // São 6 notas ao total. 
+        // Caso o valor informado para qualquer uma das notas esteja fora do limite estabelecido, 
+        // deve ser solicitado um novo valor ao usuário. 
+
+        alert("Calculo de média de um aluno.");
+
+        var notas = 0;
+
+        for (var i = 1; i <= 6; i++){
+            var nota = parseFloat(prompt("Digite a nota " + i + " do aluno (0 a 10): "));
+
+            while (nota < 0 || nota > 10){
+
+                alert("Valor inválido. Digite uma nota entre 0 e 10.");
+                nota = parseFloat(prompt("Digite a nota " + i + " do aluno (0 a 10): "));
+            }
+
+            notas += nota;
+        }
+
+        var media = notas / 6;
+        alert("A média do aluno é: " + media.toFixed(2));
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

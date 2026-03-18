@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+    //11 - Escreva um programa para imprimir todas as tabuadas de 1 a N. N será informado pelo usuário.
+
+    alert("Vamos imprimir as tabuadas do 1 ao N. (N é um valor inteiro informado pelo usuário)");
+
+    var N = parseInt(prompt("Digite um valor inteiro maior que zero: "));
+
+    while(N <= 0){
+
+        alert("Valor invalido. Digite um valor inteiro ou maior que zero.");
+        N = parseInt(prompt("Digite um valor inteiro maior que zero: "));
+    }
+
+    for (var i = 1; i <= N; i++){
+        document.write("<h3>Tabuada do " + i + "</h3>");
+
+        for (var t = 1; t <= 10; t++){
+            var resultado = i * t;
+            document.write(i + " x " + t + " = " + resultado + "<br>");
+        }
+    }
+
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
